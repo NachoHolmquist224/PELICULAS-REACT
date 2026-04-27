@@ -12,8 +12,11 @@ const FormMovie = () => {
 
   const crearPelicula = (data, e)=>{
     console.log(data)
+    const nuevaPeli = {...data, id: crypto.randomUUID() }
     //agregar el objeto data al array
-    console.log(e)
+    // console.log(crypto.randomUUID())
+    console.log(nuevaPeli)
+    setPeliculas([...peliculas, nuevaPeli])
     e.target.reset()
   }
   
