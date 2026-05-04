@@ -5,7 +5,7 @@ const Footer = () => {
         <p className="text-sm">
           Tu catálogo de cine personal.
         </p>
-        <p className="my-3">&copy; {new Date().getFullYear()} | Desarrollado por <a href="#" className="text-blue-500 hover:underline">Emi</a></p>
+        <p className="my-3">&copy; {new Date().getFullYear()} | Desarrollado por <a href="#" className="text-blue-500 hover:underline">Holmquist Ignacio</a></p>
         <p className="text-sm text-slate-500">Realizado con React & Tailwind CSS v4</p>
       </footer>
     </>
